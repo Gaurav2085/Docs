@@ -1,4 +1,3 @@
-
 FNANA (FuelNet Access & Administration) – Architecture & Workflow
 Source: Mansfield-Oil/FNANA-FuelNet. The repo has no README, so everything below is derived from the code, csproj/appsettings, SQL project and CI/CD YAML. Items marked (inferred) are deductions, not explicit in code.
 
@@ -96,3 +95,4 @@ Config sections: DLPApiConfig, ADWebApiUrl, ServiceBus (topics: users, data-perm
 ⚠ Review: appsettings.localhost.json files are committed and contain connection strings (and likely keys) – should be rotated/moved to Key Vault/variable groups; .vs/ folder is committed; targets EOL .NET Core 3.1; legacy packages (ADAL, IdentityServer4, Graph preview).
 8. Gaps
 No README/docs, no automated tests, and no IaC in the repo; Service Bus subscription names and downstream DB connections are configured outside the repo (variable groups/appsettings), so exact subscription filters and environment topology couldn't be confirmed.
+
